@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Galaxy Star Projector",
+    "category": "Home Decor",
+    "price": "$29.99",
+    "image": "https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.8,
+    "trending": true
+  },
+  {
+    "id": 2,
+    "name": "Levitating Moon Lamp",
+    "category": "Tech",
+    "price": "$89.99",
+    "image": "https://images.unsplash.com/photo-1520698188267-b50a0494df9f?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.9,
+    "trending": true
+  },
+  {
+    "id": 3,
+    "name": "Neon Gaming Sign",
+    "category": "Gaming",
+    "price": "$45.00",
+    "image": "https://images.unsplash.com/photo-1563298258-c920e44c2a38?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.7,
+    "trending": true
+  },
+  {
+    "id": 4,
+    "name": "Smart Sunset Lamp",
+    "category": "Home Decor",
+    "price": "$19.99",
+    "image": "https://images.unsplash.com/photo-1621274220379-3e334333ee8d?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.6,
+    "trending": true
+  },
+  {
+    "id": 5,
+    "name": "Transparent Keypad",
+    "category": "Tech",
+    "price": "$120.00",
+    "image": "https://images.unsplash.com/photo-1587829741301-35565576d299?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.9,
+    "trending": false
+  },
+  {
+    "id": 6,
+    "name": "Retro Pixel Clock",
+    "category": "Tech",
+    "price": "$55.99",
+    "image": "https://images.unsplash.com/photo-1550745165-9010d4506950?w=500&auto=format&fit=crop&q=60",
+    "rating": 4.8,
+    "trending": true
+  }
+]

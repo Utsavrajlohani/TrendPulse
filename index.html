@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendPulse | Discover What's Hot</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <i class="ri-pulse-fill"></i> TrendPulse
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#tech">Tech</a></li>
+            <li><a href="#viral">Viral</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="icon-btn"><i class="ri-search-line"></i></button>
+            <button class="cta-btn">Join Now</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">#1 Curation Platform</span>
+            <h1>Catch The <span class="gradient-text">Next Wave</span></h1>
+            <p>Discover the internet's most viral products before they sell out. Curated daily for the trendsetters.</p>
+            <div class="hero-btns">
+                <button class="cta-btn large">Explore Trends <i class="ri-arrow-right-line"></i></button>
+                <button class="secondary-btn">How it Works</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card c1">
+                <i class="ri-fire-fill"></i>
+                <div class="stat">
+                    <span>Viral Loading...</span>
+                    <div class="loading-bar"><div class="fill"></div></div>
+                </div>
+            </div>
+             <div class="glow-sphere"></div>
+        </div>
+    </header>
+
+    <!-- Trending Section -->
+    <section id="trending" class="trending-section">
+        <div class="section-header">
+            <h2>Trending Now <i class="ri-fire-line"></i></h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Tech">Tech</button>
+                <button class="filter-btn" data-filter="Home Decor">Home</button>
+                <button class="filter-btn" data-filter="Gaming">Gaming</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products injected by JS -->
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+        
+        <div class="load-more-container">
+            <button class="secondary-btn" id="loadMore">View All Trends</button>
+        </div>
+    </section>
+
+    <!-- Ad / Banner Section -->
+    <section class="promo-banner">
+        <div class="banner-content">
+            <h3>Start Your Own Trend</h3>
+            <p>Join our affiliate program and earn up to 20% commission on every viral hit you share.</p>
+            <button class="cta-btn">Become a Partner</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><i class="ri-pulse-fill"></i> TrendPulse</div>
+                <p>Curating the future, today.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Affiliates</a>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-tiktok-fill"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 TrendPulse Inc. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
